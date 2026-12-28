@@ -47,6 +47,12 @@ it('serves the conventions separately from the setup guide', function (): void {
         ->and($setup)->not->toContain('bunx shadcn add');
 });
 
+it('states the PHP requirements in each setup guide', function (string $uri): void {
+    expect($this->get($uri)->getContent())
+        ->toContain('PHP 8.5 or newer with the `sodium` extension')
+        ->not->toContain('8.4');
+})->with(['/create.md', '/herd.md', '/orbit.md']);
+
 it('serves the setup guide as markdown', function (): void {
     $this->get('/create.md')
         ->assertSuccessful()

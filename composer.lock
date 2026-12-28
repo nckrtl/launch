@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "863e586fb033086ccf3aa62bcbdb7183",
+    "content-hash": "4d4af2b5174758256ba58afae678bbbb",
     "packages": [
         {
             "name": "brick/math",
@@ -2403,21 +2403,21 @@
         },
         {
             "name": "nckrtl/launch-laravel",
-            "version": "v0.3.10",
+            "version": "v0.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nckrtl/launch-laravel.git",
-                "reference": "9fa90178a60b962c4133f6afb07083f0b4ec0f52"
+                "reference": "e04a0e4ad881145bfffe8b0b3906fdb5f9f1449f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nckrtl/launch-laravel/zipball/9fa90178a60b962c4133f6afb07083f0b4ec0f52",
-                "reference": "9fa90178a60b962c4133f6afb07083f0b4ec0f52",
+                "url": "https://api.github.com/repos/nckrtl/launch-laravel/zipball/e04a0e4ad881145bfffe8b0b3906fdb5f9f1449f",
+                "reference": "e04a0e4ad881145bfffe8b0b3906fdb5f9f1449f",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^12.0 || ^13.0",
-                "php": "^8.3",
+                "illuminate/contracts": "^13.46",
+                "php": "^8.5",
                 "spatie/laravel-package-tools": "^1.16"
             },
             "require-dev": {
@@ -2467,7 +2467,7 @@
             ],
             "support": {
                 "issues": "https://github.com/nckrtl/launch-laravel/issues",
-                "source": "https://github.com/nckrtl/launch-laravel/tree/v0.3.10"
+                "source": "https://github.com/nckrtl/launch-laravel/tree/v0.4.1"
             },
             "funding": [
                 {
@@ -2475,8 +2475,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-03T23:18:24+00:00",
-            "published-time": "2026-10-03T23:19:50+00:00"
+            "time": "2026-12-28T14:42:18+00:00",
+            "published-time": "2026-12-28T14:45:18+00:00"
         },
         {
             "name": "nesbot/carbon",
@@ -13182,7 +13182,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.4"
+        "php": "^8.5"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"
