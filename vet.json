@@ -1,13 +1,9 @@
 {
     "minimum-release-age": 7,
     "minimum-release-age-exclude": [
-        "guzzlehttp/guzzle",
-        "guzzlehttp/psr7",
+        "egulias/email-validator",
         "league/commonmark",
-        "symfony/http-foundation",
-        "symfony/http-kernel",
-        "symfony/mailer",
-        "symfony/mime",
-        "symfony/routing"
+        "nesbot/carbon",
+        "nette/utils"
     ]
 }
