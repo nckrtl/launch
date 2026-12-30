@@ -1,6 +1,6 @@
 # Launch — agent instructions
 
-Launch's marketing and documentation website (`launch.nckrtl.com`). It is built from `nckrtl/launch-starter-kit`, but it is not that repository: the reusable kit lives there. Stack: PHP 8.4+, Laravel 13 + Launch Laravel, React 19, TypeScript 7, Inertia v3 with SSR, VitePlus (Vite 8/Oxc), Tailwind v4, shadcn base-nova on Base UI, Lucide. Package managers: Composer and Bun. Keep both lockfiles.
+Launch's marketing and documentation website (`launch.nckrtl.com`). It is built from `nckrtl/launch-starter-kit`, but it is not that repository: the reusable kit lives there. Stack: PHP 8.5+, Laravel 13.46+ + Launch Laravel, React 19, TypeScript 7, Inertia v3 with SSR, VitePlus (Vite 8/Oxc), Tailwind v4, shadcn base-nova on Base UI, Lucide. Package managers: Composer and Bun. Keep both lockfiles.
 
 ## Read first
 

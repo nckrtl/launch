@@ -9,6 +9,7 @@ use Inertia\Middleware;
 
 class HandleInertiaRequests extends Middleware
 {
+    #[\Override]
     protected $rootView = 'app';
 
     #[\Override]

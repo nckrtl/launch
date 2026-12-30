@@ -4,6 +4,7 @@
         "guzzlehttp/guzzle",
         "guzzlehttp/psr7",
         "league/commonmark",
+        "nckrtl/launch-laravel",
         "symfony/http-foundation",
         "symfony/http-kernel",
         "symfony/mailer",
