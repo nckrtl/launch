@@ -8,10 +8,10 @@
     },
     "dependencies": {
         "@base-ui/react": "^1.8.0",
-        "@inertiajs/react": "3.11.0",
-        "@inertiajs/vite": "3.11.0",
+        "@inertiajs/react": "3.12.0",
+        "@inertiajs/vite": "3.12.0",
         "@laravel/vite-plugin-wayfinder": "^0.1.10",
-        "@nckrtl/launch-ui": "0.0.x",
+        "@nckrtl/launch-ui": "^0.1.1",
         "@vitejs/plugin-react": "^6.1.1",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
@@ -33,18 +33,14 @@
         "playwright": "~1.65.2",
         "shadcn": "^4.21.0",
         "tailwindcss": "^4.3.3",
-        "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3",
-        "vite-plus": "^0.3.3"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+        "vite-plus": "^1.12.0"
     },
     "resolutions": {
-        "@vitest/mocker": "4.1.12",
-        "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3",
-        "vitest": "4.1.11"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
     },
     "overrides": {
-        "@vitest/mocker": "4.1.12",
-        "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3",
-        "vitest": "4.1.11"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
     },
     "packageManager": "bun@1.3.14"
 }
